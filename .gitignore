@@ -1,0 +1,21 @@
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Slurm/HPC log outputs
+*.out
+*.err
+slurm-*.out
+
+# Data and heavy outputs (Adjust these names to match your project structure)
+data/
+checkpoints/
+results/
+*.npy
+*.pt
+*.pkl
+
+# Environment/Config variables
+.env
